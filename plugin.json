@@ -1,0 +1,21 @@
+{
+  "name": "gpt-image",
+  "displayName": "GPT Image 画布",
+  "description": "Cross-platform GPT Image Canvas & MCP App workbench for Antigravity: Text-to-Image generation, multi-reference image editing via OpenAI-compatible APIs, and 546+ categorized open-source prompt cases with 1-click replication.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "keywords": [
+    "gpt-image",
+    "image-generation",
+    "image-editing",
+    "prompt-gallery",
+    "openai",
+    "mcp-app"
+  ],
+  "suggestedPrompts": [
+    "打开 GPT Image 画布，浏览分类提示词广场并生图或编辑图片",
+    "在 GPT Image 画布中搜索海报或产品摄影提示词模板",
+    "使用 GPT Image 生成一张高质感产品宣传图"
+  ]
+}

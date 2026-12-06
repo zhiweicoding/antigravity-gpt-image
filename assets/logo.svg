@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="8" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="16" y1="16" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="22" y1="46" x2="74" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="56" y1="18" x2="78" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A5F3FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="url(#bg)"/>
+  <rect x="5" y="5" width="86" height="86" rx="21" stroke="url(#frame)" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="19" y="21" width="58" height="54" rx="14" stroke="url(#frame)" stroke-width="4" fill="#0F172A" fill-opacity="0.55"/>
+  <circle cx="35" cy="38" r="5.5" fill="#FDE68A"/>
+  <path d="M23 64L38.5 47.5C40.1 45.8 42.8 45.8 44.4 47.5L53 56.5L59.2 50.2C60.8 48.6 63.4 48.6 65 50.2L73 58.5V65C73 68.3 70.3 71 67 71H29C25.7 71 23 68.3 23 65V64Z" fill="url(#hills)"/>
+  <path d="M67 16L69.5 23.5L77 26L69.5 28.5L67 36L64.5 28.5L57 26L64.5 23.5L67 16Z" fill="url(#spark)"/>
+</svg>
